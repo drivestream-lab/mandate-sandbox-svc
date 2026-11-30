@@ -3,16 +3,16 @@
 <!-- launchpad:harness-start -->
 ## Harness (managed by launchpad — do not edit)
 
-Shared rules: **`.cursor/rules/*.mdc`** (git submodule, pinned at **v0.5.12**).
+Shared rules: **`.cursor/rules/*.mdc`** (git submodule, pinned at ****).
 
-Agent skills: **`prayog-skills/`** (git submodule at root, pinned at **v0.5.6**) — `/spec-draft`, `/initiative-feasibility`, `/spec-technical-review`, `/spec-implementation-plan`, `/pre-implement`, `/loop-spec`, `/learning-extract`, `/ground-spec`, `/purge-initiative-artifacts-app`, `/commit-workspace`, `/open-draft-pr`, `/create-board-tickets`.
+Agent skills: **`prayog-skills/`** (git submodule at root, pinned at **v3.0.0-rc.1**) — `/write-spec`, `/write-tests`, `/review-spec`, `/build-wave`, `/review-code`, `/close-wave`, `/sign-gate`, `/check-stale`, `/sync-tickets`, `/commit-workspace`, `/open-draft-pr`, `/create-board-tickets`.
 
 **Do not edit** `.cursor/rules/`. Skill changes go upstream in prayog-skills.
 Pin record: [`.harness-pin.yaml`](.harness-pin.yaml) (`profile: python-backend`).
 
 ### Delivery bootstrap
 
-- Contract: **sdd-delivery/v2**
+- Contract: **sdd-delivery/v3**
 - Workflow: `prayog-skills/workflow.yaml`
 - Pin record: `.harness-pin.yaml`
 - Skill hub: `.harness/skills/`
@@ -37,7 +37,7 @@ are human-only at `initiative-closure-signoff-app` / `initiative-closure-signoff
 
 ### Programme board
 
-Engineering work is tracked on **[Engineering board](https://github.com/orgs/drivestream-lab/projects)** (org Project).
+Engineering work is tracked on **[Mandate sandbox](https://github.com/orgs/drivestream-lab/projects)** (org Project).
 
 - SSOT: `mandate-sandbox-meta/config/governance-*.yaml` → `project_board` (read-only meta clone)
 - Resolve binding: `launchpad board-bind --client <id>`

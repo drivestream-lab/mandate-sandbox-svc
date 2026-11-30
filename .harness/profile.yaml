@@ -27,6 +27,15 @@ as_built:
   harness_section: "## Testing harness"
 
 development_skills:
+  - write-spec
+  - write-tests
+  - review-spec
+  - build-wave
+  - review-code
+  - close-wave
+  - sign-gate
+  - check-stale
+  - sync-tickets
   - spec-draft
   - initiative-feasibility
   - spec-technical-review
