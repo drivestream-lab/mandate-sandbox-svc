@@ -1,0 +1,12 @@
+# REVIEWERS — CODEOWNERS format with blocking|advisory.
+# Read from develop, never from the pull request under review (#41).
+# Blocking "no" blocks the next merge. Advisory is recorded only.
+# Catch-all blocking (`* … blocking`) is rejected.
+# Thresholds are Mandate-only; generated CODEOWNERS omits them.
+
+docs/prd/ @drivestream-lab/platform-engineer blocking
+docs/outline/ @drivestream-lab/platform-engineer blocking
+docs/spec/ @drivestream-lab/platform-engineer blocking
+docs/incident/ @drivestream-lab/platform-engineer advisory
+.github/workflows/ @drivestream-lab/platform-engineer blocking
+* @drivestream-lab/platform-engineer advisory
