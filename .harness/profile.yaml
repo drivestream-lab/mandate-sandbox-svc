@@ -27,26 +27,20 @@ as_built:
   harness_section: "## Testing harness"
 
 development_skills:
+  - ground-prd
   - write-spec
   - write-tests
+  - triage-item
   - review-spec
   - build-wave
   - review-code
   - close-wave
   - sign-gate
   - check-stale
+  - eval-skill
+  - review-learnings
   - sync-tickets
-  - spec-draft
-  - initiative-feasibility
-  - spec-technical-review
-  - spec-implementation-plan
-  - pre-implement
-  - loop-spec
-  - learning-extract
-  - ground-spec
-  - purge-initiative-artifacts-app
 
 forge_skills:
   - commit-workspace
   - open-draft-pr
-  - create-board-tickets
