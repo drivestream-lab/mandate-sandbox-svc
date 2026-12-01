@@ -1,0 +1,13 @@
+name: walking-skeleton-d8ef31441b
+on:
+  push:
+    branches: ["journey-d8ef31441b/walking-skeleton-d8ef31441b"]
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+jobs:
+  verify:
+    uses: drivestream-lab/mandate-verify/.github/workflows/verify.yml@main
+    with:
+      commit: ${{ github.sha }}
