@@ -5,7 +5,7 @@
 
 Shared rules: **`.cursor/rules/*.mdc`** (git submodule, pinned at ****).
 
-Agent skills: **`prayog-skills/`** (git submodule at root, pinned at **v3.0.0-rc.5**) — `/ground-prd`, `/write-spec`, `/write-tests`, `/triage-item`, `/review-spec`, `/build-wave`, `/review-code`, `/close-wave`, `/sign-gate`, `/check-stale`, `/eval-skill`, `/review-learnings`, `/sync-tickets`, `/commit-workspace`, `/open-draft-pr`.
+Agent skills: **`prayog-skills/`** (git submodule at root, pinned at **v3.0.0-rc.6**) — `/ground-prd`, `/write-spec`, `/write-tests`, `/triage-item`, `/review-spec`, `/build-wave`, `/review-code`, `/close-wave`, `/sign-gate`, `/check-stale`, `/eval-skill`, `/review-learnings`, `/sync-tickets`, `/commit-workspace`, `/open-draft-pr`.
 
 Runtimes: `.agents/skills/` (Cursor / PI / OpenCode) and `.claude/skills/` (Claude Code).
 Open the **repo root**. Re-run `launchpad apply-harness --repo mandate-sandbox-svc --apply` after clone.
