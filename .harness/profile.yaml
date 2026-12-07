@@ -39,8 +39,8 @@ development_skills:
   - check-stale
   - eval-skill
   - review-learnings
-  - sync-tickets
 
 forge_skills:
   - commit-workspace
-  - open-draft-pr
+  - open-pr
+  - sync-board
