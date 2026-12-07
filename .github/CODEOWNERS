@@ -2,7 +2,5 @@
 # Thresholds and advisory entries are Mandate-only; GitHub enforces blocking paths only.
 # Both files are read from the base branch (develop).
 
-docs/prd/ @drivestream-lab/platform-engineer
-docs/outline/ @drivestream-lab/platform-engineer
 docs/spec/ @drivestream-lab/platform-engineer
 .github/workflows/ @drivestream-lab/platform-engineer
